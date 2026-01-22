@@ -1,0 +1,177 @@
+﻿<Page x:Class="Kursovai.StartWeek"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Kursovai"
+       xmlns:converters="clr-namespace:Kursovai.Converters"
+      mc:Ignorable="d" 
+      d:DesignHeight="500" d:DesignWidth="500"
+      Title="StartWeek">
+    <Page.Resources>
+        <converters:EnumToBoolConverter x:Key="EnumToBoolConverter"/>
+        <BitmapImage x:Key="buttonImageStartWeek" UriSource="pack://application:,,,/Images/StartWeek/hand.png"/>
+
+        <Style x:Key="WeekDayBaseStyle" TargetType="Control">
+            <Setter Property="FontSize" Value="36"/>
+            <Setter Property="Background" Value="#FFC0C1"/>
+            <Setter Property="FontFamily" Value="Arial"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="White"/>
+        </Style>
+
+        <Style x:Key="WeekDayRadioButtonStyle" TargetType="RadioButton" BasedOn="{StaticResource WeekDayBaseStyle}">
+            <Setter Property="GroupName" Value="WeekDays"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="RadioButton">
+                        <Border Background="{TemplateBinding Background}" 
+                                CornerRadius="10"
+                                Padding="10">
+                            <Grid>
+                                <Image x:Name="buttonImage" 
+                                       Source="{StaticResource buttonImageStartWeek}" 
+                                       Opacity="0" 
+                                       Margin="10"
+                                       HorizontalAlignment="Right"/>
+                                <ContentPresenter HorizontalAlignment="Center" 
+                                                  VerticalAlignment="Center"/>
+                            </Grid>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsChecked" Value="True">
+                                <Setter TargetName="buttonImage" Property="Opacity" Value="1"/>
+                                <Setter Property="Foreground" Value="#71A1CA"/>
+                            </Trigger>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter Property="Background" Value="Transparent"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Page.Resources>
+
+    <Grid>
+        <Border Background="#71A1CA" CornerRadius="20">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="344"/>
+                </Grid.RowDefinitions>
+
+                <Grid Grid.Row="0">
+                    <Border VerticalAlignment="Top" Background="White" CornerRadius="0,0,20,20" Height="105" Width="102">
+                        <Image Source="pack://application:,,,/Images/Main/logo.png" Margin="10"/>
+                    </Border>
+                    <Button Command="{Binding CloseCommand}" Style="{StaticResource RoundButtonStyleTransparent}" 
+                            VerticalAlignment="Top" 
+                            HorizontalAlignment="Right" 
+                            Margin="0,15,20,0" 
+                            Height="40"
+                            Click="CloseButton_Click">
+                        <Image VerticalAlignment="Center" Source="pack://application:,,,/Images/SelectEntities/drop.png"/>
+                    </Button>
+                    <TextBlock Foreground="Black" 
+                               FontSize="50" 
+                               HorizontalAlignment="Center" 
+                               VerticalAlignment="Bottom" 
+                               FontWeight="SemiBold"
+                               FontStyle="Italic" 
+                               FontFamily="Palace Script MT" 
+                               Margin="0,0,0,5">
+                        Good Morning, Day, Night!
+                    </TextBlock>
+                </Grid>
+
+                <Grid Grid.Row="1">
+                    <Border Background="White" CornerRadius="20,20,0,0" Width="456">
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="*"/>
+                                <RowDefinition Height="145"/>
+                                <RowDefinition Height="145"/>
+                            </Grid.RowDefinitions>
+
+                            <Grid Grid.Row="0">
+                                <TextBlock Margin="0,10,0,0" 
+                                           HorizontalAlignment="Center" 
+                                           FontFamily="Arial" 
+                                           FontWeight="Bold" 
+                                           FontSize="36" 
+                                           Foreground="#0F3657">
+                                    Начало недели
+                                </TextBlock>
+                            </Grid>
+
+                            <Grid Grid.Row="1">
+                                <Border Background="#FFC0C1" CornerRadius="20" Width="351" Height="100">
+                                    <Grid>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="117"/>
+                                            <ColumnDefinition Width="117"/>
+                                            <ColumnDefinition Width="117"/>
+                                        </Grid.ColumnDefinitions>
+
+                                        <RadioButton Grid.Column="0" 
+                                                     Style="{StaticResource WeekDayRadioButtonStyle}" 
+                                                     Content="Пн"
+                                                     IsChecked="{Binding SelectedDay, Converter={StaticResource EnumToBoolConverter}, ConverterParameter=Monday}"
+                     Command="{Binding SelectDayCommand}" CommandParameter="Monday"/>
+
+                                        <RadioButton Grid.Column="1" 
+                                                     Style="{StaticResource WeekDayRadioButtonStyle}" 
+                                                     Content="Вт"
+                                                     IsChecked="{Binding SelectedDay, Converter={StaticResource EnumToBoolConverter}, ConverterParameter=Tuesday}"
+                     Command="{Binding SelectDayCommand}" CommandParameter="Tuesday"/>
+
+                                        <RadioButton Grid.Column="2" 
+                                                     Style="{StaticResource WeekDayRadioButtonStyle}" 
+                                                     Content="Ср"
+                                                     IsChecked="{Binding SelectedDay, Converter={StaticResource EnumToBoolConverter}, ConverterParameter=Wednesday}"
+                     Command="{Binding SelectDayCommand}" CommandParameter="Wednesday"/>
+                                    </Grid>
+                                </Border>
+                            </Grid>
+
+                            <Grid Grid.Row="2">
+                                <Border Background="#FFC0C1" CornerRadius="20" Width="351" Height="100">
+                                    <Grid>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="87.75"/>
+                                            <ColumnDefinition Width="87.75"/>
+                                            <ColumnDefinition Width="87.75"/>
+                                            <ColumnDefinition Width="87.75"/>
+                                        </Grid.ColumnDefinitions>
+
+                                        <RadioButton Grid.Column="0" 
+                                                     Style="{StaticResource WeekDayRadioButtonStyle}" 
+                                                     Content="Чт" IsChecked="{Binding SelectedDay, Converter={StaticResource EnumToBoolConverter}, ConverterParameter=Thursday}"
+Command="{Binding SelectDayCommand}" CommandParameter="Thursday"/>
+
+                                        <RadioButton Grid.Column="1" 
+                                                     Style="{StaticResource WeekDayRadioButtonStyle}" 
+                                                     Content="Пт" IsChecked="{Binding SelectedDay, Converter={StaticResource EnumToBoolConverter}, ConverterParameter=Friday}"
+Command="{Binding SelectDayCommand}" CommandParameter="Friday"/>
+
+                                        <RadioButton Grid.Column="2" 
+                                                     Style="{StaticResource WeekDayRadioButtonStyle}" 
+                                                     Content="Сб"
+                                                     IsChecked="{Binding SelectedDay, Converter={StaticResource EnumToBoolConverter}, ConverterParameter=Saturday}"
+Command="{Binding SelectDayCommand}" CommandParameter="Saturday"/>
+
+                                        <RadioButton Grid.Column="3" 
+                                                     Style="{StaticResource WeekDayRadioButtonStyle}" 
+                                                     Content="Вс" IsChecked="{Binding SelectedDay, Converter={StaticResource EnumToBoolConverter}, ConverterParameter=Sunday}"
+Command="{Binding SelectDayCommand}" CommandParameter="Sunday"/>
+                                    </Grid>
+                                </Border>
+                            </Grid>
+                        </Grid>
+                    </Border>
+                </Grid>
+            </Grid>
+        </Border>
+    </Grid>
+</Page>

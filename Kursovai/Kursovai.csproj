@@ -1,0 +1,131 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>Images\logo.ico</ApplicationIcon>
+  </PropertyGroup>
+	<ItemGroup>
+		<AssemblyAttribute Include="System.Runtime.CompilerServices.InternalsVisibleTo">
+			<_Parameter1>KursovaiTests</_Parameter1>
+		</AssemblyAttribute>
+	</ItemGroup>
+  <ItemGroup>
+    <None Remove="Images\Calendar\back.png" />
+    <None Remove="Images\Calendar\next.png" />
+    <None Remove="Images\CreateEntity\back.png" />
+    <None Remove="Images\CreateEntity\bold.png" />
+    <None Remove="Images\CreateEntity\colors.png" />
+    <None Remove="Images\CreateEntity\image.png" />
+    <None Remove="Images\CreateEntity\italics.png" />
+    <None Remove="Images\CreateEntity\sizeText.png" />
+    <None Remove="Images\CreateEntity\underline.png" />
+    <None Remove="Images\Entrance\close.png" />
+    <None Remove="Images\Entrance\open.png" />
+    <None Remove="Images\Find\Buttons\find.png" />
+    <None Remove="Images\Find\Buttons\good.png" />
+    <None Remove="Images\Find\Buttons\great.png" />
+    <None Remove="Images\Find\Buttons\norm.png" />
+    <None Remove="Images\Find\Buttons\sad.png" />
+    <None Remove="Images\Find\Buttons\terrible.png" />
+    <None Remove="Images\Find\cat.png" />
+    <None Remove="Images\Main\Buttons\addEntry.png" />
+    <None Remove="Images\Main\Buttons\calendar.png" />
+    <None Remove="Images\Main\Buttons\find.png" />
+    <None Remove="Images\Main\Buttons\home.png" />
+    <None Remove="Images\Main\Buttons\settings.png" />
+    <None Remove="Images\Main\logo.png" />
+    <None Remove="Images\Main\Pictures\bigCactus.png" />
+    <None Remove="Images\Main\Pictures\cat.png" />
+    <None Remove="Images\Main\Pictures\smallCactus.png" />
+    <None Remove="Images\SelectEntities\back.png" />
+    <None Remove="Images\SelectEntities\drop.png" />
+    <None Remove="Images\Settings\handCat.png" />
+    <None Remove="Images\StartWeek\hand.png" />
+    <None Remove="Images\Theme\blue.png" />
+    <None Remove="Images\Theme\brown.png" />
+    <None Remove="Images\Theme\green.png" />
+    <None Remove="Images\Theme\lightGreen.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Images\logo.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.4" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.3">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.3" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="9.0.3">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="9.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\Calendar\back.png" />
+    <Resource Include="Images\Calendar\next.png" />
+    <Resource Include="Images\CreateEntity\back.png" />
+    <Resource Include="Images\CreateEntity\bold.png" />
+    <Resource Include="Images\CreateEntity\colors.png" />
+    <Resource Include="Images\CreateEntity\underline.png" />
+    <Resource Include="Images\CreateEntity\italics.png" />
+    <Resource Include="Images\CreateEntity\sizeText.png" />
+    <Resource Include="Images\CreateEntity\image.png" />
+    <Resource Include="Images\Entrance\close.png" />
+    <Resource Include="Images\Entrance\open.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\Find\Buttons\sad.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\Find\Buttons\great.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\Find\Buttons\find.png" />
+    <Resource Include="Images\Find\Buttons\good.png" />
+    <Resource Include="Images\Find\Buttons\norm.png" />
+    <Resource Include="Images\Find\Buttons\terrible.png" />
+    <Resource Include="Images\Find\cat.png" />
+    <Resource Include="Images\Main\Buttons\addEntry.png" />
+    <Resource Include="Images\Main\Buttons\calendar.png" />
+    <Resource Include="Images\Main\Buttons\find.png" />
+    <Resource Include="Images\Main\Buttons\home.png" />
+    <Resource Include="Images\Main\Buttons\settings.png" />
+    <Resource Include="Images\Main\logo.png" />
+    <Resource Include="Images\Main\Pictures\bigCactus.png" />
+    <Resource Include="Images\Main\Pictures\cat.png" />
+    <Resource Include="Images\Main\Pictures\smallCactus.png" />
+    <Resource Include="Images\SelectEntities\back.png" />
+    <Resource Include="Images\SelectEntities\drop.png" />
+    <Resource Include="Images\Settings\handCat.png" />
+    <Resource Include="Images\StartWeek\hand.png" />
+    <Resource Include="Images\Theme\blue.png" />
+    <Resource Include="Images\Theme\brown.png" />
+    <Resource Include="Images\Theme\green.png" />
+    <Resource Include="Images\Theme\lightGreen.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="View\StartWeek.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="View\Theme.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="View\CreateLogPas.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,358 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Kursovai.Converters.BoolToStyleConverter" BaseTypeListCollapsed="true">
+    <Position X="8.25" Y="15.75" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAKAAAAIAAAAAAAAgAAAAAAAAAAAAAAIA=</HashCode>
+      <FileName>Converters\BoolToStyleConverter.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.Converters.BoolToVisibilityConverter" BaseTypeListCollapsed="true">
+    <Position X="3.5" Y="13" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAIAAAAAAAAgAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Converters\BoolToVisibilityConverter.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.Converters.ColorToBrushConverter" BaseTypeListCollapsed="true">
+    <Position X="8.25" Y="11.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAIAAAAAAAAgAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Converters\ColorToBrushConverter.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.Converters.EnumToBoolConverter" BaseTypeListCollapsed="true">
+    <Position X="5.75" Y="14.75" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAIAAAAAAAAgAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Converters\EnumToBoolConverter .cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.Converters.EqualityToBoolConverter" BaseTypeListCollapsed="true">
+    <Position X="3.5" Y="16" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAIAAAAAAAAgAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Converters\EqualityToBoolConverter.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.Converters.IntToVisibilityConverter" BaseTypeListCollapsed="true">
+    <Position X="3.5" Y="14.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAIAAAAAAAAgAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Converters\IntToVisibilityConverter.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.Converters.NullToVisibilityConverter" BaseTypeListCollapsed="true">
+    <Position X="3.5" Y="11.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAIAAAAAAAAgAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Converters\NullToVisibilityConverter.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.Converters.SafeImageSourceConverter" BaseTypeListCollapsed="true">
+    <Position X="5.75" Y="11.25" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAIAAAAAAAAgAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Converters\SafeImageSourceConverter.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.Converters.StringToVisibilityConverter" BaseTypeListCollapsed="true">
+    <Position X="5.75" Y="16.25" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAIAAAAAAAAgAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Converters\StringToVisibilityConverter.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.Migrations.InitialCreate1" Collapsed="true">
+    <Position X="33" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAI=</HashCode>
+      <FileName>Migrations\20250504194907_InitialCreate1.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Kursovai.Migrations.DiaryContextModelSnapshot">
+    <Position X="30" Y="10.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAA=</HashCode>
+      <FileName>Migrations\DiaryContextModelSnapshot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Kursovai.Model.CalendarDay">
+    <Position X="13" Y="14.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIBAAACAAAAIAAAAAAAAAAgAEAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Model\CalendarDay.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Kursovai.Model.DiaryContext" Collapsed="true">
+    <Position X="24.25" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAACAAAQAQECAAAAAAAAAAEAAAAAAAAAAAAAAAAAQ=</HashCode>
+      <FileName>Model\DiaryContext.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Kursovai.Model.DiaryEntry">
+    <Position X="38" Y="12" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAgAAAAAAAAQAAAAAAAAAAAAAAAAAAQE=</HashCode>
+      <FileName>Model\DiaryEntry.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Kursovai.Model.Emotion" Collapsed="true">
+    <Position X="31" Y="13" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAQAAAAAACAAAAAAAIQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Model\Emotion.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Kursovai.Model.Entry" Collapsed="true">
+    <Position X="34.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABAAQAAgAACAAAACAAAAgAAAAAAAQAAAAAAAAgAYQ=</HashCode>
+      <FileName>Model\Entry.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Kursovai.Model.Medium" Collapsed="true">
+    <Position X="28.5" Y="13.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQAAAAAAAAAAAAACAAAIAAAAAAAEAACQAAAAAAAQA=</HashCode>
+      <FileName>Model\Medium.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Kursovai.Model.User" Collapsed="true">
+    <Position X="34" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQACAAAAAEGACAAACgAAAgAAAAAAAACAAAQABAAAAA=</HashCode>
+      <FileName>Model\User.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Kursovai.ViewModel.CreateEntityViewModel.CreateEntityViewModel">
+    <Position X="0.75" Y="5.25" Width="2.5" />
+    <NestedTypes>
+      <Class Name="Kursovai.ViewModel.CreateEntityViewModel.CreateEntityViewModel.ImageItem" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>Model\ImageItem.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>AAEkKABBioAGWAAAIkAACwAJgAB0QDgCQARBwZRCEmE=</HashCode>
+      <FileName>Model\ImageItem.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Kursovai.Calendar" BaseTypeListCollapsed="true">
+    <Position X="41" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>View\Calendar.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.createEntitiy" BaseTypeListCollapsed="true">
+    <Position X="37.25" Y="1.5" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAAAQAAAAAAAEAAAABAAAAAAAABAABBCAQAAAAA=</HashCode>
+      <FileName>View\createEntitiy.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.CreateLogPas" BaseTypeListCollapsed="true">
+    <Position X="38.25" Y="8" Width="3" />
+    <TypeIdentifier>
+      <HashCode>AIAAAgQAAAAABQAAAAAAAAEAAAAAAAAAAAgAAAAAAAA=</HashCode>
+      <FileName>View\CreateLogPas.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.Entrance" BaseTypeListCollapsed="true">
+    <Position X="28.5" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAAQAAAAAAAAAAAAAAAEAAAAAAAAAAAgAAAAAAAA=</HashCode>
+      <FileName>View\Entrance.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.Find" BaseTypeListCollapsed="true">
+    <Position X="40.25" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAgAAAAAAAA=</HashCode>
+      <FileName>View\Find.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.findEntities" BaseTypeListCollapsed="true">
+    <Position X="29.5" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>View\findEntities.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.Main" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="29.75" Y="12.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>View\Main.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.MainWindow" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="36.25" Y="11.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABACAAEAgBEgYAAAAAAAEAAEQAAAAAAAAAAACEQAA=</HashCode>
+      <FileName>View\MainWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.Registration" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="34.75" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAgQAAAAABQAAAAAAAAAAAAAAAAAAAAgAAAAAAAA=</HashCode>
+      <FileName>View\Registration.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.SelectEntities" BaseTypeListCollapsed="true">
+    <Position X="27" Y="3.75" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>View\SelectEntities.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.Settings" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="31.25" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAgAAAUAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAA=</HashCode>
+      <FileName>View\Settings.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.StartWeek" BaseTypeListCollapsed="true">
+    <Position X="33" Y="7.5" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>View\StartWeek.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.Theme" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="41.25" Y="12" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>View\Theme.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.EncryptionHelper">
+    <Position X="13" Y="11" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AQBCAAAAAQAQAAASAAAAAAAAAAAAAAAAAgACAAAAAAA=</HashCode>
+      <FileName>ViewModel\CreateEntityViewModel\EncryptionHelper.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Kursovai.View.ImageSelect" BaseTypeListCollapsed="true">
+    <Position X="31.75" Y="13.75" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>View\ImageSelect.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.ViewModel.EntranceViewModel.EntranceViewModel">
+    <Position X="5.75" Y="5.25" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAQggABgAAQAAAAgYAAAACAAABAhAAQCAAIQIAAIBAA=</HashCode>
+      <FileName>ViewModel\EntranceViewModel\EntranceViewModel.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Kursovai.ViewModel.FindEntitiesViewModel.FindEntitesViewModel">
+    <Position X="10.75" Y="5.25" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAIAAAAOAATmAAAERAAAAIAAAUBAgBIAFAAAIABEA=</HashCode>
+      <FileName>ViewModel\FindEntitiesViewModel\FindEntitesViewModel.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Kursovai.ViewModel.FindViewModel.FindViewModel">
+    <Position X="10.75" Y="12.25" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAEAAAhEAAAAQAAAAAAAAUAAAAAABBAAIAAAA=</HashCode>
+      <FileName>ViewModel\FindViewModel\FindViewModel.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Kursovai.ViewModel.HintAndPassword.PasswordHasher">
+    <Position X="8.25" Y="13" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAKAAEAIAAAAAAIAAAAAAAAAAAgAAABAAAA=</HashCode>
+      <FileName>ViewModel\HintAndPassword\PasswordHasher.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Kursovai.ViewModel.HintAndPassword.UserRepository">
+    <Position X="5.75" Y="12.75" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAQAQAIAAAAAAAAAAAAAAABAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>ViewModel\HintAndPassword\UserRepository.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Kursovai.ViewModel.Navigation.NavigationService" BaseTypeListCollapsed="true">
+    <Position X="14.75" Y="14.25" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAQgAAAAAA=</HashCode>
+      <FileName>ViewModel\Navigation\NavigationService.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Kursovai.ViewModel.RegistrationViewModel.RegistrationViewModel">
+    <Position X="3.5" Y="5.25" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAgABgAAUICAAgIAAEACAAgCABAIgCAAARAAAIBAA=</HashCode>
+      <FileName>ViewModel\RegistrationViewModel\RegistrationViewModel.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Kursovai.ViewModel.SelectEntitiesViewModel.SelectEntitiesViewModel">
+    <Position X="8.25" Y="5.25" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAIEAAAMAATmAAAERIAAAIAAAEAAhBIAAAAAAABEA=</HashCode>
+      <FileName>ViewModel\SelectEntitiesViewModel\SelectEntitiesViewModel.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Kursovai.ViewModel.StartWeekViewModel.StartWeekViewModel">
+    <Position X="15.5" Y="5.25" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAIAAIAAAQAAAAAAAAAAMAAAAAAAAAAgAAAAACAAAA=</HashCode>
+      <FileName>ViewModel\StartWeekViewModel\StartWeekViewModel.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Kursovai.ViewModel.CalendarViewModel">
+    <Position X="15.5" Y="8.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AEAAAxAAAAKAAAABAEAAAABgAAAAQCAAQAIAAAQBCAA=</HashCode>
+      <FileName>ViewModel\CalendarViewModel.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Kursovai.ViewModel.CreateLogPasViewModel">
+    <Position X="13" Y="5.25" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>EAAAgEBgAIUAAAAgAACAACAAAAABAIACAAARAAEIBAA=</HashCode>
+      <FileName>ViewModel\CreateLogPasViewModel.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Kursovai.ViewModel.RelayCommand" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="31.5" Y="9.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAEACAAQAAECAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>ViewModel\RelayCommand.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

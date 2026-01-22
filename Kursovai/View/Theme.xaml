@@ -1,0 +1,87 @@
+﻿<Page x:Class="Kursovai.Theme"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Kursovai"
+      mc:Ignorable="d" 
+      d:DesignHeight="500" d:DesignWidth="500"
+      Title="Entrance">
+    <Page.Resources>
+        <Style x:Key="RoundButtonStyleTheme" TargetType="Button" BasedOn="{StaticResource RoundButtonStyle}">
+            <Setter Property="Background" Value="#FFC0C1"/>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#FF7375"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+    </Page.Resources>
+    <Grid>
+        <Border  Background="#0F3657" CornerRadius="20">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="344"/>
+                </Grid.RowDefinitions>
+                <Grid Grid.Row="0">
+                    <Border VerticalAlignment="Top" Background="White" CornerRadius="0,0,20,20" Height="105" Width="102">
+                        <Image Source="pack://application:,,,/Images/Main/logo.png" Margin="10"/>
+                    </Border>
+                    <Button Style="{StaticResource RoundButtonStyleTransparent}" VerticalAlignment="Top" HorizontalAlignment="Right" Margin="0,15,20,0" Height="40">
+                        <Image VerticalAlignment="Center" Source="pack://application:,,,/Images/SelectEntities/drop.png"/>
+                    </Button>
+                    <TextBlock Foreground="White" 
+                   FontSize="50" HorizontalAlignment="Center" VerticalAlignment="Bottom" FontWeight="SemiBold"
+                    FontStyle="Italic" FontFamily="Palace Script MT" Margin="0,0,0,5">Good Morning, Day, Night!</TextBlock>
+                </Grid>
+                <Grid Grid.Row="1">
+                    <Border Background="White" CornerRadius="20,20,0,0" Width="456">
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="*"/>
+                                <RowDefinition Height="145"/>
+                                <RowDefinition Height="145"/>
+                            </Grid.RowDefinitions>
+                            <Grid Grid.Row="0">
+                                <TextBlock Margin="0,10,0,0" HorizontalAlignment="Center" FontFamily="Arial" FontWeight="Bold" FontSize="36" Foreground="#71A1CA">Тема</TextBlock>
+                            </Grid>
+                            <Grid Grid.Row="1">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="228"/>
+                                    <ColumnDefinition Width="228"/>
+                                </Grid.ColumnDefinitions>
+                                <Grid Grid.Column="0">
+                                    <Button Style="{StaticResource RoundButtonStyleTheme}" Width="150" Height="100">
+                                        <Image Margin="10" Source="pack://application:,,,/Images/Theme/blue.png"/>
+                                    </Button>
+                                </Grid>
+                                <Grid Grid.Column="1">
+                                    <Button Style="{StaticResource RoundButtonStyleTheme}" Width="150" Height="100">
+                                        <Image Margin="10" Source="pack://application:,,,/Images/Theme/green.png"/>
+                                    </Button>
+                                </Grid> 
+                            </Grid>
+                            <Grid Grid.Row="2">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="228"/>
+                                    <ColumnDefinition Width="228"/>
+                                </Grid.ColumnDefinitions>
+                                <Grid Grid.Column="0">
+                                    <Button Style="{StaticResource RoundButtonStyleTheme}" Width="150" Height="100">
+                                        <Image Margin="10" Source="pack://application:,,,/Images/Theme/lightGreen.png"/>
+                                    </Button>
+                                </Grid>
+                                <Grid Grid.Column="1">
+                                    <Button Style="{StaticResource RoundButtonStyleTheme}" Width="150" Height="100">
+                                        <Image Margin="10" Source="pack://application:,,,/Images/Theme/brown.png"/>
+                                    </Button>
+                                </Grid>
+                            </Grid>
+                        </Grid>
+                    </Border>
+                </Grid>
+            </Grid>
+        </Border>
+    </Grid>
+</Page>

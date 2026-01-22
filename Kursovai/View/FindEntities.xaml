@@ -1,0 +1,66 @@
+﻿<Page x:Class="Kursovai.findEntities"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Kursovai"
+      mc:Ignorable="d" 
+      d:DesignHeight="460" d:DesignWidth="979"
+       xmlns:converters="clr-namespace:Kursovai.Converters"
+      Title="findEntities">
+    <Page.Resources>
+        <converters:NullToVisibilityConverter x:Key="NullToVisibilityConverter"/>
+        <converters:SafeImageSourceConverter x:Key="SafeImageSourceConverter"/>
+    </Page.Resources>
+    <Grid Background="#FFC0C1">
+        <Button Command="{Binding BackCommand}" Margin="0,20,0,0" Style="{StaticResource RoundButtonStyleTransparent}" HorizontalAlignment="Right" VerticalAlignment="Top" Height="40">
+            <Image VerticalAlignment="Center" Source="pack://application:,,,/Images/SelectEntities/drop.png"/>
+        </Button>
+        <StackPanel Height="360" VerticalAlignment="Bottom">
+            <StackPanel Visibility="{Binding NoEntriesMessageVisibility}">
+                <TextBlock Text="Записей нет" 
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                FontSize="24"
+                Foreground="White"
+                Margin="0,50"/>
+            </StackPanel>
+            <ItemsControl ItemsSource="{Binding Entries}" Height="380">
+                <ItemsControl.Template>
+                    <ControlTemplate TargetType="ItemsControl">
+                        <ScrollViewer Margin="0,0,40,0" VerticalScrollBarVisibility="Auto"
+                   HorizontalScrollBarVisibility="Disabled">
+                            <ItemsPresenter/>
+                        </ScrollViewer>
+                    </ControlTemplate>
+                </ItemsControl.Template>
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,0,0,20">
+                            <Button Width="800" Style="{StaticResource EntyButtonStyle}"
+     Command="{Binding DataContext.EditEntryCommand, 
+             RelativeSource={RelativeSource AncestorType=Page}}"
+     CommandParameter="{Binding}">
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock HorizontalAlignment="Left" VerticalAlignment="Center" 
+                Text="{Binding CreatedTime, StringFormat='{}{0:HH\\:mm}'}" 
+                Width="80"/>
+                                    <TextBlock VerticalAlignment="Center" Text="|" Margin="10,0"/>
+                                    <TextBlock VerticalAlignment="Center" 
+                Text="{Binding PreviewText}" 
+                Width="400" Margin="10,0"
+                TextTrimming="CharacterEllipsis"/>
+                                    <StackPanel Width="70">
+                                        <Image Source="{Binding EmotionImagePath, Converter={StaticResource SafeImageSourceConverter}}"
+Visibility="{Binding EmotionImagePath, Converter={StaticResource NullToVisibilityConverter}}"
+Height="40" Margin="10,0"/>
+                                    </StackPanel>
+                                </StackPanel>
+                            </Button>
+                        </StackPanel>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </StackPanel>
+    </Grid>
+</Page>

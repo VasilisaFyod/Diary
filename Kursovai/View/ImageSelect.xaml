@@ -1,0 +1,29 @@
+﻿<Window x:Class="Kursovai.View.ImageSelect"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Kursovai.View"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterScreen"
+        SizeToContent="WidthAndHeight"
+        Background="Transparent" WindowStyle="None"  AllowsTransparency="True"
+        MaxHeight="800"
+        MaxWidth="1200"
+        MinHeight="300"
+        MinWidth="400">
+    <Border CornerRadius="20" Background="#71A1CA">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition/>
+            </Grid.RowDefinitions>
+            <Button Click="CloseButton_Click" Style="{StaticResource RoundButtonStyleTransparent}" 
+         VerticalAlignment="Top" HorizontalAlignment="Right" Margin="0,15,20,0" Height="40">
+                <Image VerticalAlignment="Center" Source="pack://application:,,,/Images/SelectEntities/drop.png"/>
+            </Button>
+
+            <Image Grid.Row="1" x:Name="ImageViewer" Stretch="Uniform"/>
+        </Grid>
+    </Border>
+</Window>

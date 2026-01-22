@@ -1,0 +1,129 @@
+﻿<Window x:Class="Kursovai.Entrance"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+        xmlns:local="clr-namespace:Kursovai.Converters"
+        mc:Ignorable="d" 
+        Height="600" Width="500" ResizeMode="NoResize" 
+        WindowStartupLocation="CenterScreen" AllowsTransparency="True"
+        Background="Transparent" WindowStyle="None"
+        Title="Entrance">
+    <Window.Resources>
+        <local:StringToVisibilityConverter x:Key="StringToVisibilityConverter"/>
+        <Style x:Key="TogglePasswordButtonStyle" TargetType="Button" BasedOn="{StaticResource RoundButtonStyleTransparent}">
+            <Setter Property="Width" Value="40"/>
+            <Setter Property="Height" Value="20"/>
+        </Style>
+    </Window.Resources>
+    <Border Background="#71A1CA" CornerRadius="20">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="430"/>
+            </Grid.RowDefinitions>
+
+            <Grid Grid.Row="0">
+                <Border VerticalAlignment="Top" Background="White" CornerRadius="0,0,20,20" Height="105" Width="102">
+                    <Image Source="pack://application:,,,/Images/Main/logo.png" Margin="10"/>
+                </Border>
+                <Button Command="{Binding CloseAppCommand}" Style="{StaticResource RoundButtonStyleTransparent}" 
+                        VerticalAlignment="Top" HorizontalAlignment="Right" Margin="0,15,20,0" Height="40">
+                    <Image VerticalAlignment="Center" Source="pack://application:,,,/Images/SelectEntities/drop.png"/>
+                </Button>
+                <TextBlock Foreground="#000000" FontSize="50" HorizontalAlignment="Center" 
+                           VerticalAlignment="Bottom" FontWeight="SemiBold" FontStyle="Italic" 
+                           FontFamily="Palace Script MT" Margin="0,0,0,10">
+                    Good Morning, Day, Night!
+                </TextBlock>
+            </Grid>
+
+            <Grid Grid.Row="1">
+                <Border Background="White" CornerRadius="20,20,0,0" Width="456">
+                    <StackPanel HorizontalAlignment="Center">
+                        <TextBlock Margin="0,10,0,10" HorizontalAlignment="Center" FontFamily="Arial" 
+                                   FontWeight="Bold" FontSize="36" Foreground="#0F3657">Вход</TextBlock>
+
+                        <TextBlock Margin="0,15" Foreground="#FFC0C1" FontSize="24" 
+                                   FontFamily="Arial" FontWeight="Regular">Логин</TextBlock>
+                        <Border Background="#FFC0C1" Height="42" Width="398" CornerRadius="20">
+                            <StackPanel Orientation="Horizontal">
+                                <Grid>
+                                    <TextBox Style="{StaticResource RoundTextBoxStyle}" Margin="10,0,0,0" 
+                                             VerticalAlignment="Center" Foreground="White" Background="#FFC0C1" 
+                                             Width="370" FontSize="13" FontFamily="Arial" FontWeight="Regular" 
+                                             Text="{Binding Login, UpdateSourceTrigger=PropertyChanged}"/>
+                                    <TextBlock Text="{Binding LoginHint}" FontSize="13" FontFamily="Arial" 
+                                               FontWeight="Regular" Foreground="White" VerticalAlignment="Center" 
+                                               Margin="10,0,15,0" IsHitTestVisible="False" />
+                                </Grid>
+                            </StackPanel>
+                        </Border>
+
+                        <TextBlock Margin="0,15" Foreground="#FFC0C1" FontSize="24" 
+                                   FontFamily="Arial" FontWeight="Regular">Пароль</TextBlock>
+                        <Border Background="#FFC0C1" Height="42" Width="398" CornerRadius="20">
+                            <StackPanel Orientation="Horizontal">
+                                <Grid>
+                                    <PasswordBox x:Name="PasswordBox" Margin="10,0,15,0"
+                                                 Style="{StaticResource RoundPasswordBoxStyle}" 
+                                                 VerticalAlignment="Center" 
+                                                 Foreground="White" 
+                                                 Background="#FFC0C1"
+                                                 Width="315" 
+                                                 FontSize="13"
+                                                 FontFamily="Arial" 
+                                                 FontWeight="Regular"
+                                                 PasswordChanged="PasswordBox_PasswordChanged"/>
+
+                                    <TextBox x:Name="PasswordTextBox" Margin="10,0,15,0"
+                                             Style="{StaticResource RoundTextBoxStyle}" 
+                                             VerticalAlignment="Center" 
+                                             Foreground="White" 
+                                             Background="#FFC0C1"
+                                             Width="315" 
+                                             FontSize="13"
+                                             FontFamily="Arial" 
+                                             FontWeight="Regular"
+                                              TextChanged="PasswordTextBox_TextChanged" 
+                                            Visibility="Collapsed"/>
+
+                                    <TextBlock Text="{Binding PasswordHint}" 
+                                               FontSize="13"
+                                               FontFamily="Arial" 
+                                               FontWeight="Regular"
+                                               Foreground="White" 
+                                               VerticalAlignment="Center"
+                                               Margin="10,0,15,0"
+                                               IsHitTestVisible="False"
+                                               Visibility="{Binding PasswordHint, Converter={StaticResource StringToVisibilityConverter}}"/>
+                                </Grid>
+
+                                <Button x:Name="TogglePasswordButton" Click="TogglePasswordVisibility_Click" 
+                                        Width="40" Height="20" Style="{StaticResource RoundButtonStyleTransparent}">
+                                    <Image x:Name="PasswordVisibilityImage" Source="pack://application:,,,/Images/Entrance/close.png"/>
+                                </Button>
+                            </StackPanel>
+                        </Border>
+
+                        <TextBlock Text="{Binding ValidationMessage}" 
+                                   Foreground="{Binding ValidationMessageColor}"
+                                    HorizontalAlignment="Center"/>
+
+                        <Button Command="{Binding EntranceCommand}" 
+                                Margin="0,40,0,0" Width="202" Height="42" 
+                                FontSize="24" Content="Вход" 
+                                Style="{StaticResource RoundButtonStylePinkBackgroundWhite}"/>
+
+                        <Button Command="{Binding RegistrationCommand}" 
+                                Margin="0,20,0,0" Width="202" Height="42" 
+                                FontSize="24" Content="Регистрация" 
+                                Style="{StaticResource RoundButtonStylePinkBackgroundWhite}"/>
+                    </StackPanel>
+                </Border>
+            </Grid>
+            <Frame Grid.Row="1" x:Name="Registration">
+            </Frame>
+        </Grid>
+    </Border>
+</Window>
